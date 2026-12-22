@@ -530,3 +530,7 @@ export type { ObjectPoolOptions, PoolStats } from './objectPool';
 /** In-memory secondary indexes (#954). */
 export { SdkIndex } from './indexing';
 export type { IndexFieldExtractor, SdkIndexOptions, SdkIndexStats } from './indexing';
+
+/** Ranked, filterable record search (#955). */
+export { searchRecords, scoreTokenInText, tokenizeQuery } from './search';
+export type { SearchField, SearchOptions, SearchResult } from './search';
