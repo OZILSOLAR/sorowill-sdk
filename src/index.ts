@@ -538,3 +538,7 @@ export type { SearchField, SearchOptions, SearchResult } from './search';
 /** Multi-field sorting (#956). */
 export { sortBy, compareValues, reverseRecords } from './sorting';
 export type { SortCriterion, SortDirection } from './sorting';
+
+/** Declarative record filtering (#957). */
+export { filterRecords, compileFilter, matchesFilter } from './filtering';
+export type { FilterExpression, FilterCondition, FilterOperator, RecordPredicate } from './filtering';
