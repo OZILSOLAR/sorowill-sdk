@@ -146,6 +146,25 @@ export {
   isWillState,
 } from './willStateMachine';
 
+export {
+  SDK_STATES,
+  SDK_STATE_TRANSITIONS,
+  SDK_STATE_EVENTS,
+  SdkStateMachine,
+  assertValidSdkTransition,
+  canTransitionSdk,
+  getValidNextSdkStates,
+  isSdkState,
+  isTerminalSdkState,
+} from './sdkStateMachine';
+export type {
+  SdkState,
+  SdkStateEvent,
+  SdkStateTransition,
+  SdkStateMachineOptions,
+  SdkStateChangeListener,
+} from './sdkStateMachine';
+
 export { compareWills } from './willComparison';
 export type {
   CompareWillsOptions,
