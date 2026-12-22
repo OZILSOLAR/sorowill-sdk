@@ -146,6 +146,25 @@ export {
   isWillState,
 } from './willStateMachine';
 
+export {
+  SDK_STATES,
+  SDK_STATE_TRANSITIONS,
+  SDK_STATE_EVENTS,
+  SdkStateMachine,
+  assertValidSdkTransition,
+  canTransitionSdk,
+  getValidNextSdkStates,
+  isSdkState,
+  isTerminalSdkState,
+} from './sdkStateMachine';
+export type {
+  SdkState,
+  SdkStateEvent,
+  SdkStateTransition,
+  SdkStateMachineOptions,
+  SdkStateChangeListener,
+} from './sdkStateMachine';
+
 export { compareWills } from './willComparison';
 export type {
   CompareWillsOptions,
@@ -406,6 +425,15 @@ export type {
 export { DebugLogger, DEFAULT_REDACTED_KEYS, REDACTED } from './debugLogger';
 export type { DebugLoggerOptions } from './debugLogger';
 
+export {
+  ServiceLocator,
+  ServiceNotRegisteredError,
+} from './serviceLocator';
+export type {
+  ServiceFactory,
+  ServiceKey,
+} from './serviceLocator';
+
 export { buildSep7TxUri, parseSep7Callback } from './sep7';
 export { SEP7_MAX_ENVELOPE_BYTES, SEP7_MAX_URI_LENGTH } from './sep7';
 export type { BuildSep7TxUriOptions, Sep7CallbackResult } from './sep7';
@@ -527,18 +555,6 @@ export type { Component as DecoratedComponent, ComponentDecorator } from './deco
 export { ObjectPool, PoolClosedError } from './objectPool';
 export type { ObjectPoolOptions, PoolStats } from './objectPool';
 
-/** In-memory secondary indexes (#954). */
-export { SdkIndex } from './indexing';
-export type { IndexFieldExtractor, SdkIndexOptions, SdkIndexStats } from './indexing';
-
-/** Ranked, filterable record search (#955). */
-export { searchRecords, scoreTokenInText, tokenizeQuery } from './search';
-export type { SearchField, SearchOptions, SearchResult } from './search';
-
-/** Multi-field sorting (#956). */
-export { sortBy, compareValues, reverseRecords } from './sorting';
-export type { SortCriterion, SortDirection } from './sorting';
-
-/** Declarative record filtering (#957). */
-export { filterRecords, compileFilter, matchesFilter } from './filtering';
-export type { FilterExpression, FilterCondition, FilterOperator, RecordPredicate } from './filtering';
+export { Sampler, SamplingStrategy, SamplingError } from './sampling';
+export type { SamplerOptions, Sample, SampleStatistics } from './sampling';
+export { computeRequiredSampleSize, computeProportionConfidenceInterval } from './sampling';
