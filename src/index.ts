@@ -526,3 +526,7 @@ export type { Component as DecoratedComponent, ComponentDecorator } from './deco
 
 export { ObjectPool, PoolClosedError } from './objectPool';
 export type { ObjectPoolOptions, PoolStats } from './objectPool';
+
+/** In-memory secondary indexes (#954). */
+export { SdkIndex } from './indexing';
+export type { IndexFieldExtractor, SdkIndexOptions, SdkIndexStats } from './indexing';
