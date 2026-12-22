@@ -534,3 +534,7 @@ export type { IndexFieldExtractor, SdkIndexOptions, SdkIndexStats } from './inde
 /** Ranked, filterable record search (#955). */
 export { searchRecords, scoreTokenInText, tokenizeQuery } from './search';
 export type { SearchField, SearchOptions, SearchResult } from './search';
+
+/** Multi-field sorting (#956). */
+export { sortBy, compareValues, reverseRecords } from './sorting';
+export type { SortCriterion, SortDirection } from './sorting';
